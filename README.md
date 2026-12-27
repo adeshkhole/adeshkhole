@@ -7,7 +7,7 @@
 
 
 
-- 👨‍💻 All of my projects are available at [http://adeshkhole.ezyro.com/?i=1](http://adeshkhole.ezyro.com/?i=1)
+- 👨‍💻 All of my projects are available at [https://adeshkhole.github.io](https://adeshkhole.github.io)
 
 - 📫 How to reach me **adeshkhole@gmail.com**
 
